@@ -1,0 +1,108 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #fff;
+  color: #202939;
+  font: 14px/1.45 Arial, Helvetica, sans-serif;
+}
+
+.page {
+  width: min(920px, calc(100% - 32px));
+  margin: 40px auto;
+}
+
+.food-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr));
+  gap: 12px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #8caec4;
+  border-radius: 4px;
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 7px 10px;
+  background: #0768d9;
+  color: #fff;
+  font-weight: bold;
+}
+
+button {
+  cursor: pointer;
+  border: 0;
+  color: #fff;
+  font: inherit;
+}
+
+button:focus-visible {
+  outline: 2px solid #162b43;
+  outline-offset: 2px;
+}
+
+.dismiss {
+  width: 25px;
+  height: 25px;
+  padding: 0;
+  border-radius: 50%;
+  background: #be233b;
+  font-size: 18px;
+}
+
+.card-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 10px;
+}
+
+.card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 2px;
+}
+
+.card h2 {
+  margin: 6px 0 2px;
+  color: #135a91;
+  font-size: 18px;
+}
+
+.card h3 {
+  margin: 0 0 4px;
+  color: #795600;
+  font-size: 13px;
+}
+
+.card p,
+.card ul {
+  margin: 0 0 12px;
+}
+
+.card ul {
+  padding-left: 20px;
+}
+
+.add {
+  margin-top: auto;
+  padding: 6px 10px;
+  border-radius: 3px;
+  background: #0768d9;
+}
+
+.add:hover,
+.add[aria-pressed="true"] {
+  background: #084583;
+}

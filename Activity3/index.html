@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Activity 3 | Filipino Food Gallery</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="cards.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <section class="food-grid" aria-label="Food gallery">
+      <article class="card" aria-labelledby="food-1">
+        <header class="card-header">
+          <span>Item 1</span>
+          <button class="dismiss" type="button" aria-label="Remove Sardine Smoothie">&times;</button>
+        </header>
+        <div class="card-content">
+          <img
+          src="smootiesardines.jpg"
+          alt="A can of sardines in tomato sauce beside a glass with food"
+        >
+          <h2 id="food-1">Sardine Smoothie</h2>
+          <h3>Description</h3>
+          <p>A can of Ligo sardines sits beside a glass with a red layer under the ice and a piece of fish on the rim. The presentation makes the sardines look like a smoothie.</p>
+          <h3>In the photo</h3>
+          <ul>
+            <li>Ligo sardines in tomato sauce</li>
+            <li>Ice</li>
+            <li>Fish garnish</li>
+          </ul>
+          <button class="add" type="button" aria-pressed="false">Add</button>
+        </div>
+      </article>
+
+      <article class="card" aria-labelledby="food-2">
+        <header class="card-header">
+          <span>Item 2</span>
+          <button class="dismiss" type="button" aria-label="Remove Dried Fish Fries">&times;</button>
+        </header>
+        <div class="card-content">
+          <img
+          src="frays.jpg"
+          alt="Small dried fish placed inside a red takeaway container"
+        >
+          <h2 id="food-2">Dried Fish Fries</h2>
+          <h3>Description</h3>
+          <p>Small whole dried fish stick out of a red fries carton. The familiar packaging gives this preserved seafood a playful fast-food presentation.</p>
+          <h3>In the photo</h3>
+          <ul>
+            <li>Small whole dried fish</li>
+            <li>Red fries carton</li>
+          </ul>
+          <button class="add" type="button" aria-pressed="false">Add</button>
+        </div>
+      </article>
+
+      <article class="card" aria-labelledby="food-3">
+        <header class="card-header">
+          <span>Item 3</span>
+          <button class="dismiss" type="button" aria-label="Remove 18-Day Balut">&times;</button>
+        </header>
+        <div class="card-content">
+          <img
+          src="pokemon.jpg"
+          alt="A balut egg being opened and served with sauce"
+        >
+          <h2 id="food-3">18-Day Balut</h2>
+          <h3>Description</h3>
+          <p>Balut is a fertilized duck egg that is incubated and then cooked. The photo describes the egg as 18 days old and shows it being served with sauce.</p>
+          <h3>In the photo</h3>
+          <ul>
+            <li>Partially peeled balut</li>
+            <li>Sauce from a squeeze bottle</li>
+          </ul>
+          <button class="add" type="button" aria-pressed="false">Add</button>
+        </div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
