@@ -1,11 +1,41 @@
 {
-    "version": "0.2.0",
-    "configurations": [
-        {
-            "type": "chrome",
-            "request": "launch",
-            "name": "Run Current Activity in Chrome",
-            "file": "${fileDirname}/index.html"
-        }
-    ]
+    "version":  "0.2.0",
+    "configurations":  [
+                           {
+                               "type":  "chrome",
+                               "request":  "launch",
+                               "name":  "Run Current Activity in Chrome",
+                               "file":  "${fileDirname}/index.html"
+                           },
+                           {
+                               "type":  "chrome",
+                               "request":  "launch",
+                               "name":  "Run Activity 1 in Chrome",
+                               "file":  "${workspaceFolder}/Activity1/index.html"
+                           },
+                           {
+                               "type":  "chrome",
+                               "request":  "launch",
+                               "name":  "Run Activity 2 in Chrome",
+                               "file":  "${workspaceFolder}/Activity2/index.html"
+                           },
+                           {
+                               "type":  "chrome",
+                               "request":  "launch",
+                               "name":  "Run Activity 3 in Chrome",
+                               "file":  "${workspaceFolder}/Activity3/index.html"
+                           },
+                           {
+                               "type":  "chrome",
+                               "request":  "launch",
+                               "name":  "Run Activity 4 in Chrome",
+                               "file":  "${workspaceFolder}/Activity4/index.html"
+                           },
+                           {
+                               "type":  "chrome",
+                               "request":  "launch",
+                               "name":  "Run Activity 5 in Chrome",
+                               "file":  "${workspaceFolder}/Activity5/index.html"
+                           }
+                       ]
 }

@@ -38,22 +38,24 @@ body {
   font-weight: bold;
 }
 
-button {
-  cursor: pointer;
-  border: 0;
-  color: #fff;
-  font: inherit;
+.dismiss-toggle {
+  position: absolute;
+  opacity: 0;
 }
 
-button:focus-visible {
-  outline: 2px solid #162b43;
+.dismiss-toggle:focus-visible + .dismiss {
+  outline: 2px solid white;
   outline-offset: 2px;
 }
 
+.card:has(.dismiss-toggle:checked) {
+  display: none;
+}
 .dismiss {
   width: 25px;
   height: 25px;
-  padding: 0;
+  text-align: center;
+  cursor: pointer;
   border-radius: 50%;
   background: #be233b;
   font-size: 18px;
@@ -97,12 +99,23 @@ button:focus-visible {
 
 .add {
   margin-top: auto;
+  color: white;
+  cursor: pointer;
   padding: 6px 10px;
   border-radius: 3px;
   background: #0768d9;
 }
 
 .add:hover,
-.add[aria-pressed="true"] {
+.add:has(input:checked) {
   background: #084583;
+}
+
+.added,
+.add input:checked + span {
+  display: none;
+}
+
+.add input:checked ~ .added {
+  display: inline;
 }

@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Activity 3 | Filipino Food Gallery</title>
   <link rel="stylesheet" href="style.css">
-  <script src="cards.js" defer></script>
 </head>
 <body>
   <main class="page">
@@ -13,7 +12,8 @@
       <article class="card" aria-labelledby="food-1">
         <header class="card-header">
           <span>Item 1</span>
-          <button class="dismiss" type="button" aria-label="Remove Sardine Smoothie">&times;</button>
+          <input class="dismiss-toggle" type="checkbox" id="dismiss-1">
+          <label class="dismiss" for="dismiss-1" aria-label="Remove Sardine Smoothie">&times;</label>
         </header>
         <div class="card-content">
           <img
@@ -29,14 +29,19 @@
             <li>Ice</li>
             <li>Fish garnish</li>
           </ul>
-          <button class="add" type="button" aria-pressed="false">Add</button>
+          <label class="add">
+            <input type="checkbox">
+            <span>Add</span>
+            <span class="added">Added</span>
+          </label>
         </div>
       </article>
 
       <article class="card" aria-labelledby="food-2">
         <header class="card-header">
           <span>Item 2</span>
-          <button class="dismiss" type="button" aria-label="Remove Dried Fish Fries">&times;</button>
+          <input class="dismiss-toggle" type="checkbox" id="dismiss-2">
+          <label class="dismiss" for="dismiss-2" aria-label="Remove Dried Fish Fries">&times;</label>
         </header>
         <div class="card-content">
           <img
@@ -51,14 +56,19 @@
             <li>Small whole dried fish</li>
             <li>Red fries carton</li>
           </ul>
-          <button class="add" type="button" aria-pressed="false">Add</button>
+          <label class="add">
+            <input type="checkbox">
+            <span>Add</span>
+            <span class="added">Added</span>
+          </label>
         </div>
       </article>
 
       <article class="card" aria-labelledby="food-3">
         <header class="card-header">
           <span>Item 3</span>
-          <button class="dismiss" type="button" aria-label="Remove 18-Day Balut">&times;</button>
+          <input class="dismiss-toggle" type="checkbox" id="dismiss-3">
+          <label class="dismiss" for="dismiss-3" aria-label="Remove 18-Day Balut">&times;</label>
         </header>
         <div class="card-content">
           <img
@@ -73,7 +83,11 @@
             <li>Partially peeled balut</li>
             <li>Sauce from a squeeze bottle</li>
           </ul>
-          <button class="add" type="button" aria-pressed="false">Add</button>
+          <label class="add">
+            <input type="checkbox">
+            <span>Add</span>
+            <span class="added">Added</span>
+          </label>
         </div>
       </article>
     </section>
